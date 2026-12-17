@@ -67,7 +67,7 @@ USE_TZ = True
 STATIC_URL = 'static/'
 STATICFILES_DIRS = [BASE_DIR / 'static']
 DEFAULT_AUTO_FIELD = 'django.db.models.BigAutoField'
-
+LOGIN_URL = 'login'
 # ---------------------------------------------------------------------
 # [LANGKAH 1] ARAHKAN @login_required KE HALAMAN LOGIN KITA
 # Aksi : Tempel 1 baris LOGIN_URL tepat di bawah garis ini
